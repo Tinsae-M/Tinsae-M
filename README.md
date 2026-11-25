@@ -1,24 +1,21 @@
-# Hi, I'm Tinsae (Ti)
+<h1>I'm Ti 🌍</h1>
 
-**Growth and Marketing Operations | B2B Outbound**
+**Growth and Marketing Operations, B2B outbound.** Based in Dubai, working across the UAE, Africa, Europe and the US.
 
-I run the operations behind B2B growth: outbound programs, campaigns and the systems that keep delivery on track. Based in Dubai, working across the UAE, Africa, Europe and the US.
+I run the operations behind B2B growth: outbound programs, campaigns and the systems that keep delivery on track. I started in social media and community, and grew into growth and marketing operations. I write [Above and Beyond](https://www.linkedin.com/in/tinsae2026), my LinkedIn newsletter on marketing, work and creativity.
 
-## What I work on
+---
 
-* B2B outbound and lead generation
-* Marketing operations: CRM, marketing automation, landing pages and webinars
-* Campaign delivery across multiple markets and client accounts
-* Team leadership, onboarding and quality control
+### Currently
 
-## What I'm building here
+- Running B2B outbound and lead generation across multiple client accounts
+- Building marketing operations systems: CRM, automation, landing pages and webinars
+- Writing about marketing, work and creativity, with a soft spot for African music and art
 
-I use this space to build and document GTM workflows with AI, in public. First up: an agent that researches target accounts and scores them against an ICP. New repos will appear here as they ship.
+---
 
-## Writing
-
-**Above and Beyond**, my LinkedIn newsletter on marketing, work and creativity.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/tinsae2026)
+<p>
+<a href="https://www.linkedin.com/in/tinsae2026"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat" /></a>
+<a href="https://www.linkedin.com/in/tinsae2026"><img src="https://img.shields.io/badge/Above%20and%20Beyond-111111?style=flat" /></a>
+<a href="https://github.com/Tinsae-M"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat" /></a>
+</p>
