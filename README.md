@@ -1,21 +1,30 @@
 <h1>I'm Ti 🌍</h1>
 
-**Growth and Marketing Operations, B2B outbound.** Based in Dubai, working across the UAE, Africa, Europe and the US.
+**Marketer and builder. Growth, outbound and marketing operations for B2B teams.**
 
-I run the operations behind B2B growth: outbound programs, campaigns and the systems that keep delivery on track. I started in social media and community, and grew into growth and marketing operations. I write [Above and Beyond](https://www.linkedin.com/in/tinsae2026), my LinkedIn newsletter on marketing, work and creativity.
+I started my career in Addis Ababa and now work from the UAE with teams across Africa, the Middle East, Europe and the US. Over six years I've grown from social media and community into growth and marketing operations: building outbound programs, running the systems behind campaigns, and leading the team that delivers them.
+
+Now I build with AI. I take the work I used to do by hand and turn it into skills and agents that any marketer can use, and I share them here.
 
 ---
+
+### What I work on
+
+- B2B outbound and lead generation on LinkedIn
+- Marketing operations: CRM, automation and the systems that keep a funnel running
+- GTM and full funnel strategy, social media and influencer marketing
 
 ### Currently
 
-- Running B2B outbound and lead generation across multiple client accounts
-- Building marketing operations systems: CRM, automation, landing pages and webinars
-- Writing about marketing, work and creativity, with a soft spot for African music and art
+- Building AI skills for marketers, starting with [ICP Scout](https://github.com/Tinsae-M/icp-scout)
+- Learning HubSpot, Clay and n8n to automate more of the funnel
+- Writing Above and Beyond, my LinkedIn newsletter on marketing, work and creativity
 
 ---
 
+Outside work: music, African literature and any form of art.
+
 <p>
 <a href="https://www.linkedin.com/in/tinsae2026"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat" /></a>
-<a href="https://www.linkedin.com/in/tinsae2026"><img src="https://img.shields.io/badge/Above%20and%20Beyond-111111?style=flat" /></a>
-<a href="https://github.com/Tinsae-M"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat" /></a>
+<a href="https://github.com/Tinsae-M/icp-scout"><img src="https://img.shields.io/badge/ICP%20Scout-111111?logo=github&logoColor=white&style=flat" /></a>
 </p>
