@@ -25,5 +25,4 @@ Outside work: music, African literature and any form of art.
 
 <p>
 <a href="https://www.linkedin.com/in/tinsae2026"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat" /></a>
-<a href="https://github.com/Tinsae-M/icp-scout"><img src="https://img.shields.io/badge/ICP%20Scout-111111?logo=github&logoColor=white&style=flat" /></a>
 </p>
