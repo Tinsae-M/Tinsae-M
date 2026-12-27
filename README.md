@@ -17,7 +17,6 @@ Now I build with AI. I take the work I used to do by hand and turn it into skill
 ### Currently
 
 - Building AI skills for marketers, starting with [ICP Scout](https://github.com/Tinsae-M/icp-scout)
-- Learning HubSpot, Clay and n8n to automate more of the funnel
 - Writing Above and Beyond, my LinkedIn newsletter on marketing, work and creativity
 
 ---
