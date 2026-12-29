@@ -1,3 +1,5 @@
+<img src="assets/banner.jpg" width="100%" alt="" />
+
 <h1>I'm Ti 🌍</h1>
 
 **Marketer and builder. Growth, outbound and marketing operations for B2B teams.**
