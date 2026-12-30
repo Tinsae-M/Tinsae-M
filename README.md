@@ -2,7 +2,7 @@
 
 <h1>I'm Ti 🌍</h1>
 
-I take the marketing work I used to do by hand and turn it into skills anyone can use.
+I turn repetitive marketing tasks into AI skills anyone can use.
 
 ### Currently
 
